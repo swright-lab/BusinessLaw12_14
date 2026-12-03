@@ -12,6 +12,6 @@
 // =====================================================
 
 window.MEDIA = [
-  { title: "Audio overview", type: "audio", link: "" },
-  { title: "Video lesson",   type: "video", link: "" }
+  { title: "Audio overview", type: "audio", link: "https://drive.google.com/file/d/1jtaOWyd6pqueoLaZIMg3pmARFkXTiij1/view?usp=drive_link" },
+  { title: "Video lesson",   type: "video", link: "https://drive.google.com/file/d/1oy_NhshCuLp5HLkcsMRstCE4Np-GbQQL/view?usp=sharing" }
 ];
